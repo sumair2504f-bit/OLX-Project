@@ -1,0 +1,235 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #eaf0ff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#car{
+    height: 50px;
+    width: 60px;
+
+}
+#pro{
+    height: 50px;
+    width: 60px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo {
+  width: 50px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.icon {
+  width: 22px;
+  height: 22px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login {
+  color: #002f34;
+  font-weight: bold;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.sell-btn {
+  padding: 8px 20px;
+  border-radius: 25px;
+  border: 2px solid #fff;
+color: white;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#div1{
+    height: 80px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#head{
+    height: 40px;
+    width: 300px;
+    
+}
+#inp{
+    height: 40px;
+    width: 900px;
+}
+button{
+    height: 45px;
+    width: 80px;
+    background: #000;
+    color: yellow;
+    border: none;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+}
+li{
+    list-style: none;
+}
+.img1{
+    margin-left: 30px;
+    border-radius: 10px;
+}
+.imain{
+    height: 100px;
+    width: 100px;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.para{
+margin-left: 60px;
+}
+.card{
+    height: 500px;
+    width: 300px;
+    border: 2px solid black;
+    margin-left: 30px;
+}
+h3{
+margin-left: 20px;
+margin-top: 10px;
+}
+h4{
+margin-left: 20px;
+}
+p{
+margin-left: 20px;
+}
+.display{
+    display: flex;
+}
+.flex{
+    display: flex;
+}
+h1{
+    margin-left: 40px;
+}
+#mechanic{
+      display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  border-radius: 10px;
+}
+.card:hover{
+    border-radius: 10px black;
+}
+#mainbaner{
+      display: block;
+  margin: auto;
+  width: 70%;
+  margin-top: 30px;
+}
+#final{
+    height: 160px;
+    border: 1px solid black;
+    display: flex;
+    background-color: lightgray;
+}
+.heading{
+    color: blue;
+}
+#find{
+    justify-content: center;
+    align-items: center;
+    margin-left: 300px;
+}
+
+footer {
+  background: #002f34;
+  color: white;
+  padding: 40px 20px 10px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-col a {
+  display: block;
+  color: #cfd8dc;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.social a img {
+  width: 28px;
+  margin-right: 10px;
+  filter: brightness(0) invert(1);
+  transition: 0.2s;
+}
+
+.social a img:hover {
+  transform: scale(1.1);
+}
+
+.bottom-bar {
+  text-align: center;
+  padding: 15px 0 5px;
+  font-size: 14px;
+  color: #cfd8dc;
+}
+#face{
+    border-radius: 100%;
+}
+#tik{
+    border-radius: 100%;
+}
+#insta{
+    border-radius: 100%;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
